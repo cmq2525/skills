@@ -2,7 +2,7 @@
 
 A reusable Agent Skill for initializing and maintaining software project documentation using Docs as Code. It separates project direction, release planning, feature requirements, design decisions, acceptance criteria, and implementation tracking.
 
-通用软件项目文档治理 Skill：主 PRD、Roadmap、Release Plan、Enhancement Proposal（EP）、研发任务、验收及文档同步。优先复用项目已有规范；不绑定技术栈或具体 Agent。
+支持主 PRD、未排期构想（IDEA）、版本规划、提案（EP）、验收与文档治理。按[文档职责和知识用途](references/docs-as-code-guide.md#3-文档分层与职责)分别判断在哪里维护信息、怎样服务当前任务。优先复用项目已有规范。
 
 ## Install / 安装
 
@@ -22,12 +22,15 @@ Example prompts:
 
 - Use `project-docs-management` to initialize documentation for this repository. Generate a project PRD, roadmap, initial release plan, and proposal rules. Do not implement code.
 - Use `project-docs-management` to split this feature into requirements, design questions, and acceptance criteria. Reuse existing proposals where possible.
-- 使用 project-docs-management 检查项目文档是否与实际代码、验收结果和已批准需求一致，列出整改建议。
+- 把这个还不成熟的想法记入创意池，本期不做。下次规划里程碑时回顾。
+- 精简这份提案，让评审人先看到待决问题，保留执行和验收需要的细节。
+- 审计批量重试相关的知识体系，从提案追到测试，按风险列出缺口，暂不改文件。
+- 从提案原文生成本版评审进展概览，附来源链接。
 
 ## Contents / 文件说明
 
 - [`SKILL.md`](SKILL.md): portable execution instructions.
 - [`references/docs-as-code-guide.md`](references/docs-as-code-guide.md): full methodology and design rationale.
-- `assets/`: templates for the PRD, roadmap, release plan, EP, proposal rules, and AGENTS.md.
+- `assets/`: templates for the PRD, idea index and entries, roadmap, release plan, EP, proposal rules, and AGENTS.md.
 
 The full guide stays in the skill. Project-specific documents and adopted proposal rules belong in the target repository; they must remain usable without the skill. The agent writes only files within the requested scope and does not automatically commit, push, or implement unrelated changes.

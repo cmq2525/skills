@@ -10,9 +10,11 @@
 | Supersedes | None |
 | Tracking issue | TBD |
 
+<!-- Status 必填且只填一个当前状态。新提案从 draft 开始。裁剪模板时保留 Status 和 Review History。 -->
+
 ## 1. Summary
 
-简要描述变更及用户价值。
+简述变更与用户价值。需要评审人决策时，先点明待决问题和主要取舍。
 
 ## 2. Motivation
 
@@ -50,12 +52,7 @@ TBD（根据适用范围考虑安全、性能、可靠性、兼容性等）。
 
 ## 5. Design
 
-未进入技术设计阶段时，标为 TBD，不臆测最终方案。
-
-- 整体方案及职责边界：TBD
-- 接口、状态与数据模型：TBD
-- 执行流程与异常处理：TBD
-- 兼容性、安全及资源影响：TBD
+按需说明职责、接口与状态、异常处理、兼容性、安全及资源影响。已有独立设计时链接原文。尚未设计可只写 TBD，影响决策的问题列入 Open Questions。
 
 ## 6. Alternatives Considered
 
@@ -71,7 +68,7 @@ TBD（根据适用范围考虑安全、性能、可靠性、兼容性等）。
 |---|---|---|---|
 | AC-001 | REQ-001 | TBD | TBD |
 
-补充必要的单元、集成、端到端、异常、兼容性或性能验证；分阶段功能可定义各阶段验收标准。
+写明正常与异常场景的可观察结果。验证方式注明已有检查的入口、计划新增的断言或人工核验步骤。实际执行结果记录在 Implementation / Verification。
 
 ## 9. Open Questions
 
@@ -79,6 +76,23 @@ TBD（根据适用范围考虑安全、性能、可靠性、兼容性等）。
 |---|---|---|
 | TBD | TBD | TBD |
 
-## 10. Implementation / Verification
+## 10. Review History（评审记录）
+
+暂无评审记录。
+
+<!-- 首次记录时替换上面的提示。以后每轮追加一节，保留此前结论。未知信息标为 TBD。
+### YYYY-MM-DD · 第 N 轮 · 评审类型
+
+- 评审人及依据（如 PR 或纪要链接）
+- 本轮结论与关键理由
+
+| 意见 | 处理结果（采纳 / 否决 / 延期 / 待决） | 理由 | 关联需求、验收编号或章节 |
+|---|---|---|---|
+| TBD | TBD | TBD | TBD |
+
+同步更新正文、验收条件及 Open Questions。仅在整份提案明确获批后将 Status 改为 accepted。
+-->
+
+## 11. Implementation / Verification
 
 实际交付范围、关联 PR/Issue、与批准设计的偏差、验证证据及未验收事项。未实现时标记 Not implemented；禁止伪造结果。
